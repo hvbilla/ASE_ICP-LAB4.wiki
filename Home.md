@@ -1,7 +1,7 @@
 # Ionic App Development and Unit testing
 ## Teammates:
-Sai Harshavardhan Maddula
-Raj Marri
+ * Sai Harshavardhan Maddula
+ * Raj Marri
 
 ## Contents:
 * Registration
@@ -22,7 +22,7 @@ The HTML and controller code are as below:
 ![](https://github.com/hvbilla/ASE_ICP-LAB4/blob/master/Documentation/Registration_ts.PNG)
 
 Unit testcases are as below:
-
+![](https://github.com/hvbilla/ASE_ICP-LAB4/blob/master/Documentation/unittesting_Registration.PNG)
 ### Login:
 Login is validated using the data present in the Local storage.If the validated successfully, then It allows to access the webservices. Here we can see the UI for Signin as below
 ![](https://github.com/hvbilla/ASE_ICP-LAB4/blob/master/Documentation/signIn_Image.PNG)
